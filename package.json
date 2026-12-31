@@ -1,0 +1,10 @@
+{
+  "name": "zellijnetauto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node --check web/engine.mjs && node --check web/app.mjs && node --check app/cli.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "eth0": {
+    "enabled": true,
+    "vlan": 10,
+    "mtu": 1500
+  },
+  "eth1": {
+    "enabled": false,
+    "vlan": 20,
+    "mtu": 1500
+  }
+}
